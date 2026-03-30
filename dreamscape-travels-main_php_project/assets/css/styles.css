@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+:root {
+  --background: 0 0% 100%;
+  --foreground: 220 20% 15%;
+
+  --card: 0 0% 100%;
+  --card-foreground: 220 20% 15%;
+
+  --popover: 0 0% 100%;
+  --popover-foreground: 220 20% 15%;
+
+  /* Exoticca-like Coral Primary */
+  --primary: 11 88% 55%;
+  --primary-foreground: 0 0% 100%;
+
+  --secondary: 210 20% 96%;
+  --secondary-foreground: 220 20% 15%;
+
+  --muted: 210 20% 96%;
+  --muted-foreground: 220 10% 46%;
+
+  --accent: 210 100% 50%; /* Nice deep blue accent */
+  --accent-foreground: 0 0% 100%;
+
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+
+  --border: 220 13% 91%;
+  --input: 220 13% 91%;
+  --ring: 11 88% 55%;
+
+  --radius: 1rem;
+
+  --sale: 11 88% 55%;
+  --sale-foreground: 0 0% 100%;
+  --success: 152 60% 40%;
+  --success-foreground: 0 0% 100%;
+
+  --hero-overlay: linear-gradient(to right, hsla(220, 20%, 5%, 0.6) 0%, hsla(220, 20%, 5%, 0.1) 70%, transparent 100%);
+  --card-overlay: linear-gradient(to top, hsla(220, 20%, 5%, 0.9) 0%, hsla(220, 20%, 5%, 0.2) 60%, transparent 100%);
+
+  --font-display: 'Outfit', sans-serif;
+  --font-body: 'Outfit', sans-serif;
+
+  --shadow-card: 0 8px 30px rgba(0,0,0,0.06);
+  --shadow-card-hover: 0 16px 40px rgba(0,0,0,0.12);
+  --shadow-search: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+* {
+  border-color: hsl(var(--border) / 1);
+}
+
+body {
+  background-color: hsl(var(--background) / 1);
+  color: hsl(var(--foreground) / 1);
+  font-family: var(--font-body);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
